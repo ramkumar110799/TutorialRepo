@@ -1,0 +1,63 @@
+2025-05-06 20:14:43,415 +0530 [main] INFO  (BaseClass.java:38) - Broweser get initialized
+2025-05-06 20:14:44,816 +0530 [main] INFO  (BaseClass.java:40) - Navigated to the URL
+2025-05-06 20:14:47,251 +0530 [main] INFO  (BaseClass.java:53) - Browser get closed
+2025-05-06 20:25:11,944 +0530 [main] INFO  (BaseClass.java:38) - Broweser get initialized
+2025-05-06 20:25:12,907 +0530 [main] INFO  (BaseClass.java:40) - Navigated to the URL
+2025-05-06 20:25:14,569 +0530 [main] INFO  (TestInput.java:39) - Name Entered from Excel
+2025-05-06 20:25:14,600 +0530 [main] INFO  (TestInput.java:41) - Getting the text of the data
+2025-05-06 20:25:14,601 +0530 [main] INFO  (TestInput.java:43) - Printing the name of the data
+2025-05-06 20:25:14,713 +0530 [main] INFO  (TestInput.java:39) - Name Entered from Excel
+2025-05-06 20:25:14,732 +0530 [main] INFO  (TestInput.java:41) - Getting the text of the data
+2025-05-06 20:25:14,733 +0530 [main] INFO  (TestInput.java:43) - Printing the name of the data
+2025-05-06 20:25:14,846 +0530 [main] INFO  (TestInput.java:39) - Name Entered from Excel
+2025-05-06 20:25:14,862 +0530 [main] INFO  (TestInput.java:41) - Getting the text of the data
+2025-05-06 20:25:14,862 +0530 [main] INFO  (TestInput.java:43) - Printing the name of the data
+2025-05-06 20:25:14,911 +0530 [main] INFO  (TestInput.java:61) - Getting the actual text
+2025-05-06 20:25:15,041 +0530 [main] INFO  (TestInput.java:65) - Clearing and sending the new name
+2025-05-06 20:25:15,066 +0530 [main] INFO  (TestInput.java:69) - Verifing the data
+2025-05-06 20:25:15,447 +0530 [main] INFO  (BaseClass.java:53) - Browser get closed
+2025-05-06 22:51:36,946 +0530 [main] INFO  (BaseClass.java:58) - Broweser get initialized
+2025-05-06 22:51:38,859 +0530 [main] INFO  (BaseClass.java:62) - Navigated to the URL
+2025-05-06 22:51:40,617 +0530 [main] INFO  (TestInput.java:39) - Name Entered from Excel
+2025-05-06 22:51:40,640 +0530 [main] INFO  (TestInput.java:41) - Getting the text of the data
+2025-05-06 22:51:40,641 +0530 [main] INFO  (TestInput.java:43) - Printing the name of the data
+2025-05-06 22:51:40,731 +0530 [main] INFO  (TestInput.java:39) - Name Entered from Excel
+2025-05-06 22:51:40,745 +0530 [main] INFO  (TestInput.java:41) - Getting the text of the data
+2025-05-06 22:51:40,746 +0530 [main] INFO  (TestInput.java:43) - Printing the name of the data
+2025-05-06 22:51:40,837 +0530 [main] INFO  (TestInput.java:39) - Name Entered from Excel
+2025-05-06 22:51:40,853 +0530 [main] INFO  (TestInput.java:41) - Getting the text of the data
+2025-05-06 22:51:40,853 +0530 [main] INFO  (TestInput.java:43) - Printing the name of the data
+2025-05-06 22:51:40,920 +0530 [main] INFO  (TestInput.java:61) - Getting the actual text
+2025-05-06 22:51:41,078 +0530 [main] INFO  (TestInput.java:65) - Clearing and sending the new name
+2025-05-06 22:51:41,110 +0530 [main] INFO  (TestInput.java:69) - Verifing the data
+2025-05-06 22:51:41,588 +0530 [main] INFO  (BaseClass.java:77) - Browser get closed
+2025-05-06 22:59:54,742 +0530 [main] INFO  (BaseClass.java:58) - Broweser get initialized
+2025-05-06 22:59:56,167 +0530 [main] INFO  (BaseClass.java:62) - Navigated to the URL
+2025-05-06 22:59:57,803 +0530 [main] INFO  (TestInput.java:44) - Name Entered from Excel
+2025-05-06 22:59:57,824 +0530 [main] INFO  (TestInput.java:46) - Getting the text of the data
+2025-05-06 22:59:57,824 +0530 [main] INFO  (TestInput.java:48) - Printing the name of the data
+2025-05-06 22:59:57,917 +0530 [main] INFO  (TestInput.java:44) - Name Entered from Excel
+2025-05-06 22:59:57,935 +0530 [main] INFO  (TestInput.java:46) - Getting the text of the data
+2025-05-06 22:59:57,935 +0530 [main] INFO  (TestInput.java:48) - Printing the name of the data
+2025-05-06 22:59:58,034 +0530 [main] INFO  (TestInput.java:44) - Name Entered from Excel
+2025-05-06 22:59:58,048 +0530 [main] INFO  (TestInput.java:46) - Getting the text of the data
+2025-05-06 22:59:58,049 +0530 [main] INFO  (TestInput.java:48) - Printing the name of the data
+2025-05-06 22:59:58,097 +0530 [main] INFO  (TestInput.java:68) - Getting the actual text
+2025-05-06 22:59:58,205 +0530 [main] INFO  (TestInput.java:73) - Clearing and sending the new name
+2025-05-06 22:59:58,228 +0530 [main] INFO  (TestInput.java:78) - Verifing the data
+2025-05-06 22:59:58,730 +0530 [main] INFO  (BaseClass.java:78) - Browser get closed
+2025-05-14 11:05:21,755 +0530 [main] INFO  (BaseClass.java:58) - Broweser get initialized
+2025-05-14 11:05:23,265 +0530 [main] INFO  (BaseClass.java:62) - Navigated to the URL
+2025-05-14 11:05:24,835 +0530 [main] INFO  (TestInput.java:44) - Name Entered from Excel
+2025-05-14 11:05:24,853 +0530 [main] INFO  (TestInput.java:46) - Getting the text of the data
+2025-05-14 11:05:24,854 +0530 [main] INFO  (TestInput.java:48) - Printing the name of the data
+2025-05-14 11:05:24,939 +0530 [main] INFO  (TestInput.java:44) - Name Entered from Excel
+2025-05-14 11:05:24,953 +0530 [main] INFO  (TestInput.java:46) - Getting the text of the data
+2025-05-14 11:05:24,953 +0530 [main] INFO  (TestInput.java:48) - Printing the name of the data
+2025-05-14 11:05:25,045 +0530 [main] INFO  (TestInput.java:44) - Name Entered from Excel
+2025-05-14 11:05:25,062 +0530 [main] INFO  (TestInput.java:46) - Getting the text of the data
+2025-05-14 11:05:25,063 +0530 [main] INFO  (TestInput.java:48) - Printing the name of the data
+2025-05-14 11:05:25,117 +0530 [main] INFO  (TestInput.java:68) - Getting the actual text
+2025-05-14 11:05:25,267 +0530 [main] INFO  (TestInput.java:73) - Clearing and sending the new name
+2025-05-14 11:05:25,289 +0530 [main] INFO  (TestInput.java:78) - Verifing the data
+2025-05-14 11:05:25,816 +0530 [main] INFO  (BaseClass.java:78) - Browser get closed

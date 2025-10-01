@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-05-14T11:05:23 IST" name="Default suite" finished-at="2025-05-14T11:05:25 IST" duration-ms="2247">
+    <groups>
+    </groups>
+    <test started-at="2025-05-14T11:05:23 IST" name="Default test" finished-at="2025-05-14T11:05:25 IST" duration-ms="2247">
+      <class name="tests.TestInput">
+        <test-method is-config="true" signature="browserOpen()[pri:0, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:13 IST" name="browserOpen" finished-at="2025-05-14T11:05:23 IST" duration-ms="9453" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserOpen -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:23 IST" name="setup" finished-at="2025-05-14T11:05:23 IST" duration-ms="43" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="ClickEdit()[pri:0, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:23 IST" name="ClickEdit" finished-at="2025-05-14T11:05:23 IST" duration-ms="142" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ClickEdit -->
+        <test-method signature="enteringName(java.lang.String)[pri:1, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:24 IST" name="enteringName" data-provider="getData" finished-at="2025-05-14T11:05:24 IST" duration-ms="118" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ramkumar R]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enteringName -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:24 IST" name="setup" finished-at="2025-05-14T11:05:24 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:24 IST" name="setup" finished-at="2025-05-14T11:05:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="enteringName(java.lang.String)[pri:1, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:24 IST" name="enteringName" data-provider="getData" finished-at="2025-05-14T11:05:24 IST" duration-ms="92" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Arul Selvan]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enteringName -->
+        <test-method signature="enteringName(java.lang.String)[pri:1, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:24 IST" name="enteringName" data-provider="getData" finished-at="2025-05-14T11:05:25 IST" duration-ms="111" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[KavinSelva Ganesh]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enteringName -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:24 IST" name="setup" finished-at="2025-05-14T11:05:24 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:25 IST" name="setup" finished-at="2025-05-14T11:05:25 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="getTextandAppendName()[pri:2, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:25 IST" name="getTextandAppendName" finished-at="2025-05-14T11:05:25 IST" duration-ms="196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getTextandAppendName -->
+        <test-method signature="testGetText()[pri:3, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:25 IST" name="testGetText" finished-at="2025-05-14T11:05:25 IST" duration-ms="29" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetText -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:25 IST" name="setup" finished-at="2025-05-14T11:05:25 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testClearText()[pri:4, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:25 IST" name="testClearText" finished-at="2025-05-14T11:05:25 IST" duration-ms="113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testClearText -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:25 IST" name="setup" finished-at="2025-05-14T11:05:25 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:25 IST" name="setup" finished-at="2025-05-14T11:05:25 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testDisabled()[pri:5, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:25 IST" name="testDisabled" finished-at="2025-05-14T11:05:25 IST" duration-ms="35" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDisabled -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:25 IST" name="setup" finished-at="2025-05-14T11:05:25 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testReadOnly()[pri:6, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:25 IST" name="testReadOnly" finished-at="2025-05-14T11:05:25 IST" duration-ms="34" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testReadOnly -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TestInput@618425b5]" started-at="2025-05-14T11:05:25 IST" name="tearDown" finished-at="2025-05-14T11:05:26 IST" duration-ms="532" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TestInput -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
